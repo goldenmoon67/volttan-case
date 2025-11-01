@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: ai-image-editor-backend
+    env: python
+    region: oregon
+    plan: free
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "uvicorn app.main:app --host 0.0.0.0 --port $PORT"
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.0
+      - key: FAL_API_KEY
+        sync: false
+      - key: DATABASE_URL
+        value: sqlite:///./app.db
+      - key: ALLOWED_ORIGINS
+        value: "https://new-project-blue-xi.vercel.app"
+      - key: DEBUG
+        value: "False"
+

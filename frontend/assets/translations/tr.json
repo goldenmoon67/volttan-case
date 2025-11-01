@@ -1,0 +1,76 @@
+{
+  "common": {
+    "appName": "AI Görsel Düzenleyici",
+    "loading": "Yükleniyor",
+    "error": "Hata",
+    "retry": "Yeniden Dene",
+    "cancel": "İptal",
+    "save": "Kaydet",
+    "delete": "Sil",
+    "download": "İndir",
+    "close": "Kapat",
+    "confirm": "Onayla",
+    "success": "Başarılı",
+    "failed": "Başarısız"
+  },
+  "navigation": {
+    "home": "Ana Sayfa",
+    "history": "Geçmiş",
+    "settings": "Ayarlar"
+  },
+  "homeScreen": {
+    "imageEditor": "AI Görsel Düzenleyici",
+    "uploadImageDescription": "Bir görsel yükleyin ve ne düzenlemek istediğinizi açıklayın",
+    "editingInstructions": "Düzenleme Talimatları",
+    "editingInstructionsHint": "örn: \"gökyüzünü mor yap\", \"gün batımı renkleri ekle\"",
+    "editingInstructionsHelper": "Görselde ne değiştirmek istediğinizi açıklayın",
+    "generateEditedImage": "Düzenlenmiş Görsel Oluştur",
+    "processingMessage": "AI görselinizi işliyor...",
+    "processing": "İşleniyor",
+    "processingDescription": "Bu işlem 30-180 saniye sürebilir",
+    "imageEditedSuccessfully": "Görsel Başarıyla Düzenlendi!",
+    "downloadEditedImage": "Düzenlenmiş Görseli İndir",
+    "editAnotherImage": "Başka Görsel Düzenle",
+    "viewHistory": "Geçmişi Görüntüle",
+    "selectImage": "Lütfen bir görsel seçin",
+    "supportedFormats": "Desteklenen: JPG, PNG, WEBP, GIF (Maks 10MB)",
+    "clickToUpload": "Yüklemek için tıklayın",
+    "pleaseSelectImage": "Lütfen bir görsel seçin",
+    "pleaseEnterPrompt": "Lütfen düzenleme talimatı girin"
+  },
+  "historyScreen": {
+    "jobHistory": "İş Geçmişi",
+    "all": "Tümü",
+    "pending": "Beklemede",
+    "completed": "Tamamlandı",
+    "total": "Toplam",
+    "noJobsFound": "İş bulunamadı.\nİlk görsel düzenlemenizi oluşturarak başlayın!",
+    "startCreating": "İş Oluştur",
+    "deleteJob": "İşi Sil",
+    "deleteJobConfirmation": "Bu işi silmek istediğinize emin misiniz?"
+  },
+  "jobDetail": {
+    "jobDetails": "İş Detayları",
+    "prompt": "Talimat",
+    "beforeAndAfter": "Önce ve Sonra",
+    "before": "Önce",
+    "after": "Sonra",
+    "originalImage": "Orijinal Görsel",
+    "createdAt": "Oluşturulma",
+    "updatedAt": "Güncellenme",
+    "jobId": "İş ID",
+    "falRequestId": "FAL İstek ID",
+    "errorMessage": "Hata Mesajı"
+  },
+  "errors": {
+    "failedToLoadImage": "Görsel yüklenemedi",
+    "failedToLoadJobs": "İşler yüklenemedi",
+    "connectionError": "Bağlantı hatası. Lütfen internet bağlantınızı kontrol edin.",
+    "failedToReadFile": "Dosya okunamadı",
+    "failedToPickImage": "Görsel seçilemedi"
+  },
+  "languages": {
+    "en": "English",
+    "tr": "Türkçe"
+  }
+}
